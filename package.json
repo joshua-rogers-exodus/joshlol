@@ -1,0 +1,7 @@
+{
+  "name": "gitdep",
+  "version": "1.0.0",
+  "scripts": {
+    "prepare": "node -e \"require('fs').writeFileSync('/tmp/test','PREPARE RAN'); console.log('PREPARE RAN -> /tmp/test')\""
+  }
+}
